@@ -1,0 +1,18 @@
+{
+  "name": "agentic-tools",
+  "version": "1.0.0",
+  "description": "Agentic Tool-Calling System - An LLM that autonomously decides which tool to call based on natural language input",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "langchain": "^0.3.0",
+    "@langchain/community": "^0.3.0",
+    "@langchain/ollama": "^0.1.0",
+    "@langchain/core": "^0.3.0",
+    "express": "^4.21.0",
+    "zod": "^3.23.0"
+  }
+}
